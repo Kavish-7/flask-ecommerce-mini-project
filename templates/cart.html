@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Shopping Cart</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center;margin-top:30px;">
+Shopping Cart
+</h1>
+
+<div class="cards">
+
+{% for item in cart_items %}
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/products/' + item[3]) }}">
+
+<h2>{{ item[1] }}</h2>
+
+<p>Price: ${{ item[2] }}</p>
+
+<p>Quantity: {{ item[4] }}</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

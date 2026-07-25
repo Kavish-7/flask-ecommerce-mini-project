@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Catalogue</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center;margin-top:30px;">
+Product Catalogue
+</h1>
+
+<div class="cards">
+
+{% for product in products %}
+
+<div class="card">
+
+<img src="{{ url_for('static', filename='images/products/' + product[4]) }}"
+     alt="{{ product[1] }}">
+
+<h3>{{ product[1] }}</h3>
+
+<p>Category: {{ product[3] }}</p>
+
+<p><strong>${{ product[2] }}</strong></p>
+
+<a href="/add_to_cart/{{ product[0] }}">
+    <button>Add to Cart</button>
+</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</body>
+
+</html>

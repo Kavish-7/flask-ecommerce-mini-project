@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavish Store</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<header>
+
+    <div class="logo">
+        🛍️ Kavish Store
+    </div>
+
+    <nav>
+
+        <a href="/">Home</a>
+
+        <a href="/catalogue">Catalogue</a>
+
+    </nav>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            placeholder="Search Products">
+
+    </div>
+
+    <div class="menu">
+
+        <a href="/login">Login</a>
+
+        <a href="/register">Register</a>
+
+        <a href="/cart">🛒 Cart</a>
+
+    </div>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Discover Your Perfect Style</h1>
+
+        <p>Shop electronics, fashion, accessories and more.</p>
+
+        <a href="/catalogue">
+            <button>Shop Now</button>
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="categories">
+
+<h2>Categories</h2>
+
+<div class="cards">
+
+<div class="card">
+Electronics
+</div>
+
+<div class="card">
+Fashion
+</div>
+
+<div class="card">
+Shoes
+</div>
+
+<div class="card">
+Accessories
+</div>
+
+</div>
+
+</section>
+
+
+<section class="products">
+
+<h2>Featured Products</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Smart Watch</h3>
+
+<p>$120</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<h3>Headphones</h3>
+
+<p>$80</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<h3>Sneakers</h3>
+
+<p>$150</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+<div class="card">
+
+<h3>Backpack</h3>
+
+<p>$60</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>
+
+© 2026 Kavish Store | Mini Project
+
+</p>
+
+</footer>
+
+</body>
+</html>

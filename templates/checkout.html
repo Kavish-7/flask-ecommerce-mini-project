@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Checkout</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<h1 style="text-align:center;">
+Checkout
+</h1>
+
+<table border="1"
+style="margin:auto;
+width:70%;
+text-align:center;">
+
+<tr>
+
+<th>Product</th>
+
+<th>Price</th>
+
+<th>Quantity</th>
+
+</tr>
+
+{% for item in items %}
+
+<tr>
+
+<td>{{ item[0] }}</td>
+
+<td>${{ item[1] }}</td>
+
+<td>{{ item[2] }}</td>
+
+</tr>
+
+{% endfor %}
+
+<tr>
+
+<td colspan="2">
+
+<strong>Total</strong>
+
+</td>
+
+<td>
+
+<strong>${{ total }}</strong>
+
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<div style="text-align:center;">
+
+<a href="/place_order">
+
+<button>
+
+Place Order
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>

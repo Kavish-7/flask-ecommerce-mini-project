@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        🛍️ Kavish Store
+    </div>
+
+    <nav>
+
+        <a href="/">Home</a>
+        <a href="/catalogue">Catalogue</a>
+        <a href="/cart">Cart</a>
+        <a href="/checkout">Checkout</a>
+
+    </nav>
+
+</header>
+
+<div class="dashboard">
+
+    <h1>Welcome to Kavish Store 🎉</h1>
+
+    <p>You have successfully logged in.</p>
+
+    <br>
+
+    <a href="/catalogue">
+        <button>Start Shopping</button>
+    </a>
+
+</div>
+
+</body>
+</html>
